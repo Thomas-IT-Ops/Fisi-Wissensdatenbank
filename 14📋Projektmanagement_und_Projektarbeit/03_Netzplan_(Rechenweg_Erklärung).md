@@ -17,7 +17,7 @@ Jeder Vorgangsknoten enthält oben die **Nummer und Bezeichnung des Vorgangs** s
 * **Untere Zeile (Späte Lage & Puffer):** `SAZ` (Spätester Anfang) | `GP` (Gesamtpuffer) | `FP` (Freier Puffer) | `SEZ` (Spätestes Ende)
 
 
-![[03_netzplan_mit_Rechenweg.jpg]]
+![[03_Netzplan_mit_Rechenweg.jpg]]
 
 ### Formeln und Rechenwege
 * **Vorwärtsrechnung (links $\rightarrow$ rechts, Start bei `0`):**
