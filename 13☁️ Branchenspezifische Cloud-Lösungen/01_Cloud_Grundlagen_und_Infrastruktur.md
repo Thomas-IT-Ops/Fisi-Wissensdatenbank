@@ -79,4 +79,42 @@ graph TD
     E --> E1["Managementkonsole"]
     E --> E2["CLI & Browser-Shell"]
     E --> E3["SDKs"]
-´´´
+```
+
+## Vergleichsübersicht & Kennzahlen
+
+| Merkmal / Modell | Kernprinzip | Typischer Einsatz / Vorteil | Prüfungsrelevante Abgrenzung |
+| :--- | :--- | :--- | :--- |
+| **Cloud** | Vollständig cloudbasierte Bereitstellung & Nutzung | Schnelle Agilität, variable Kosten (OPEX), weltweite Skalierung | Keine eigene physische RZ-Infrastruktur nötig |
+| **Private Cloud (vor Ort)** | Lokale Ressourcen mit Virtualisierung & Management | Dedizierte lokale Ressourcen, bestehende lokale Infrastruktur | Bietet meist weniger elastische Cloud-Vorteile |
+| **Hybrid** | Verknüpfung von Cloud- und lokaler Infrastruktur | Schrittweise Erweiterung in die Cloud, Anbindung lokaler Systeme | Kombination aus On-Premises und Cloud |
+| **Region** | Geografischer Standort mit mehreren AZs | Datenschutz/Compliance, Latenz, regionale Verfügbarkeit | Enthält mehrere getrennte Availability Zones |
+| **Availability Zone (AZ)** | Eigenständige(s) RZ / getrennte Einrichtungen in einer Region | Hochverfügbarkeit und Fehlertoleranz innerhalb einer Region | Redundante Strom-, Netzwerk- und Konnektivitätsversorgung |
+| **Shared Responsibility** | Geteilte Sicherheits- und Compliance-Verantwortung | Klare Abgrenzung zwischen Anbieter- und Kundenpflichten | Anbieter: **der** Cloud; Kunde: **in der** Cloud |
+### ⚠️ IHK-Prüfungsstolperfallen & Praxistipps
+
+> [!WARNING] **Stolperfalle 1: Skalierbarkeit und Elastizität gleichsetzen**
+> 
+> - **Fehler:** _Skalierbarkeit_ und _Elastizität_ als Synonyme verwenden.
+>     
+> - **Korrektur:** _Skalierbarkeit_ beschreibt die Fähigkeit, mit steigender Last wachsen zu können (vertikal oder horizontal). _Elastizität_ bezeichnet das _automatische_ Hoch- und Herunterskalieren passend zum aktuellen Bedarf.
+>     
+
+> [!WARNING] **Stolperfalle 2: Shared Responsibility falsch zuordnen**
+> 
+> - **Fehler:** Annehmen, der Cloud-Anbieter übernehme automatisch alle Sicherheits- und Compliance-Aufgaben für Daten und Zugriffe des Kunden.
+>     
+> - **Korrektur:** Der Anbieter sichert _die_ Cloud (Infrastruktur), der Kunde verantwortet _in_ der Cloud (eigene Daten, Zugriffe, Konfigurationen und Anwendungen).
+>     
+
+> [!TIP] **Prüfungstipp für AP01 & AP02** Achte in Aufgabenstellungen auf Signale wie _„geringe Vorabinvestitionen“_, _„variable Kosten“_ oder _„schnelle Bereitstellung in Minuten“_ – diese verweisen direkt auf _OPEX / Pay-as-you-go_ und _Agilität_. Bei Ausfallszenarien innerhalb eines Standorts ist die Verteilung auf **mehrere Availability Zones** der entscheidende Architekturpunkt.
+
+### 🧠 Lernkontrolle & Prüfungsfragen
+
+- **Antwort:** _Variable Kosten_ bedeuten, dass du nur für tatsächlich genutzte Ressourcen zahlst und keine hohen Fixkosten im Voraus bindest. _Skaleneffekte_ entstehen dadurch, dass große Anbieter die Nutzung vieler Kunden bündeln und dadurch geringere Stückkosten erzielen, was niedrigere Preise ermöglicht.
+    
+
+- **Antwort:** Eine _Availability Zone_ besteht aus mindestens einem eigenständigen Rechenzentrum bzw. getrennten Einrichtungen mit redundanter Strom-, Netzwerk- und Konnektivitätsversorgung. Da eine einzelne Zone dennoch ein gemeinsamer lokaler Ausfallbereich bleibt, werden hochverfügbare Systeme auf **mindestens zwei Availability Zones** verteilt, um den Ausfall einer Zone abzufangen.
+    
+
+- **Antwort:** Der Anbieter sichert die Infrastruktur (_Sicherheit der Cloud_), während der Kunde für die _Sicherheit in der Cloud_ verantwortlich bleibt – also insbesondere für den Schutz eigener Daten, die Verwaltung von Zugriffen und die sichere Konfiguration eigener Systeme und Anwendungen.
