@@ -208,3 +208,104 @@ init();
 | **DSGVO**                                      | IT-Recht                    | Die Europäische Datenschutz-Grundverordnung; regelt streng und verbindlich den Umgang mit personenbezogenen Daten.                                                                                                                                                             |
 | **Urheberrecht**                               | IT-Recht                    | Schützt das geistige Eigentum von Schöpfern (z. B. selbst geschriebener Quellcode, Dokumentationen, Designs) vor unbefugtem Kopieren.                                                                                                                                          |
 | CIDR-Notation                                  | Netzwerk                    | Sagt uns wie groß ein Netzwerk ist. `/26` zeigt wieviele bits reserviert sind. Berechnung: 32Bits(gesamt Bits)-26 Bits (reservierte Bits)= 6 Bit für den Host-Anteil.                                                                                                          |
+
+| Fachbegriff | Kategorie | Einfache Erklärung für Einsteiger (AP1-relevant) |
+| :--- | :--- | :--- |
+| **Abbildung** | Mathematik | Mathematische Funktion, die Elementen einer Definitionsmenge Elemente einer Wertemenge zuordnet. |
+| **Access Point** | Netzwerk | Zentraler Verteilerknoten für drahtlose Geräte in einem WLAN. |
+| **Active Directory** | Betriebssysteme / Server | LDAP-basierter Verzeichnisdienst von Microsoft (wichtiger Bestandteil von Windows Server) zur zentralen Verwaltung von Nutzern und Ressourcen. |
+| **ADSL** | Netzwerk | Asymmetric Digital Subscriber Line – DSL-Variante mit höherer Download- als Upload-Rate. |
+| **Adware** | IT-Sicherheit | Kostenlose Software, die durch Einblenden von Werbebannern finanziert wird (teilweise mit Spyware-Funktionen). |
+| **AGP** | Hardware | Accelerated Graphics Port – älterer Grafik-Steckplatz auf dem Mainboard, heute durch PCI Express ersetzt. |
+| **Akzessor** | Softwareentwicklung | Methode, die gesteuerten Lese- oder Schreibzugriff auf Attribute eines Objekts ermöglicht. |
+| **Algorithmus** | Softwareentwicklung | Schritt-für-Schritt-Anleitung zur Problemlösung oder Datenverarbeitung in Mathematik und Informatik. |
+| **ALU** | Hardware | Arithmetic-Logical Unit – Recheneinheit eines Mikroprozessors für arithmetische und logische Operationen. |
+| **Android** | Betriebssysteme | Linux-basiertes Betriebssystem von Google für Smartphones, Tablets und andere Mobilgeräte. |
+| **ANSI** | Grundlagen / Standards | American National Standards Institute – US-Normungsorganisation (entspricht in etwa dem DIN). |
+| **Anwendungsserver** | Server / Architektur | Siehe Application Server. |
+| **APFS** | Betriebssysteme | Apple File System – Standard-Dateisystem für aktuelle macOS-Versionen. |
+| **API** | Softwareentwicklung | Application Programming Interface – Schnittstelle, über die Programme Funktionen eines Systems oder Dienstes nutzen können. |
+| **App** | Software | Kurzform für Application / Anwendungsprogramm, vor allem für Mobilgeräte, zunehmend aber auch für Desktop-Programme genutzt. |
+| **Application Server** | Server / Architektur | Serversoftware, die eine Laufzeit- und Ausführungsumgebung für verteilte Anwendungen bereitstellt. |
+| **ARP** | Netzwerk | Address Resolution Protocol – löst im lokalen Netzwerk bekannte IP-Adressen in die zugehörigen MAC-Adressen auf. |
+| **ARPA / ARPANET** | Netzwerk | Agentur des US-Verteidigungsministeriums bzw. das 1969 gestartete Vorgängernetzwerk des heutigen Internets. |
+| **Array** | Programmierung | Datenstruktur / Variable, die mehrere über einen Index ansprechbare Werte speichert (auch assoziatives Array / Hash). |
+| **ASCII** | Grundlagen / Datenformate | Früher weitverbreiteter 7-Bit-Zeichensatz (128 Zeichen) für Buchstaben, Ziffern, Satzzeichen und Steuerzeichen. |
+| **ASCII-/Binärmodus** | Netzwerk / Protokolle | Übertragungsmodi (z. B. bei FTP): ASCII wandelt Zeilenumbrüche zielsystemabhängig um, Binärmodus überträgt Daten unverändert. |
+| **ASP.NET** | Webentwicklung | Microsoft-Technologie für dynamische Webseiten und Webanwendungen auf Basis des .NET-Frameworks. |
+| **Assembler** | Programmierung | Menschenlesbare Kürzelsprache (Mnemonics) für die Maschinensprache eines Prozessors sowie das Programm, das daraus Maschinencode erzeugt. |
+| **Ausdruck** | Programmierung / Mathematik | Verknüpfung aus Konstanten, Variablen, Operatoren und Funktionsaufrufen, die zu einem Wert ausgewertet wird. |
+| **Aussage** | Mathematik / Logik | Logischer Satz (oder Gleichung/Ungleichung), der eindeutig wahr oder eindeutig falsch ist. |
+| **Autonomes System (AS)** | Netzwerk | Zusammenhängendes Netzwerk / Teilnetzwerk unter einheitlicher Routing-Verwaltung (internes vs. externes Routing). |
+| **Backdoor** | IT-Sicherheit | Hintertür, über die ein Angreifer heimlich auf ein System zugreifen kann (oft über Trojaner installiert). |
+| **Baum** | Algorithmen & Datenstrukturen | Hierarchische Datenstruktur aus Knoten mit höchstens einem Vorgänger (Wurzel hat keinen) und beliebig vielen Nachfolgern (Spezialfall eines Graphen). |
+| **Bedingungserfüllungsproblem** | Algorithmen & Datenstrukturen | Such-/Optimierungsproblem, bei dem Variablen Werte aus einem Wertebereich so zugewiesen werden, dass alle Bedingungen erfüllt sind (z. B. Sudoku). |
+| **Berechenbarkeit** | Theoretische Informatik | Legt fest, ob für ein Problem überhaupt ein Algorithmus existiert, der in endlicher Zeit eine Lösung liefert. |
+| **Berkeley Socket API** | Netzwerk / Programmierung | Programmierschnittstelle (ursprünglich aus BSD-Unix) für TCP/IP-Netzwerkkommunikation. |
+| **Bezeichner** | Programmierung | Name für eine Variable, Funktion, Klasse oder Methode im Quellcode. |
+| **BGP** | Netzwerk | Border Gateway Protocol – wichtiges Routing-Protokoll für den Datenaustausch zwischen autonomen Systemen im Internet. |
+| **Big-Endian-Architektur** | Hardware / Architektur | Speicherreihenfolge, bei der das höchstwertige Byte (MSB) an der niedrigsten Speicheradresse liegt (Gegenteil: Little-Endian). |
+| **Binärbaum** | Algorithmen & Datenstrukturen | Baumstruktur, bei der jeder Knoten höchstens zwei Kindknoten (Nachfolger) besitzt. |
+| **Binäre Suche** | Algorithmen & Datenstrukturen | Schnelles Suchverfahren auf sortierten Datenmengen durch wiederholtes Halbieren des Suchbereichs. |
+| **Binary Coded Decimals (BCD)** | Grundlagen / Datenformate | Codierung von Dezimalziffern, bei der jede einzelne Ziffer (0–9) in 4 Bit binär dargestellt wird. |
+| **BIOS** | Hardware | Basic Input/Output System – Firmware auf dem Mainboard, die beim Start Hardware prüft und den Bootvorgang einleitet. |
+| **Blue Book** | Hardware / Medien | Standard für Mixed-Mode-CDs (Audio- und Datentracks). |
+| **Bluetooth** | Netzwerk / Hardware | Funkstandard für Verbindungen über kurze Distanzen zwischen Geräten wie Smartphones, Headsets oder Tastaturen. |
+| **Boolesche Algebra** | Mathematik / Logik | Von George Boole entwickelte Algebra der Wahrheitswerte (wahr/falsch bzw. 1/0) und logischen Verknüpfungen. |
+| **BPMN** | Geschäftsprozessanalyse | Business Process Model and Notation – Standard zur grafischen Modellierung von Geschäftsprozessen. |
+| **Breitensuche** | Algorithmen & Datenstrukturen | Suchverfahren in Graphen/Bäumen, das Knoten schichtweise bzw. nach wachsender Entfernung vom Startknoten untersucht. |
+| **Bridge** | Netzwerk | Netzwerkgerät zur Verbindung von Segmenten auf Schicht 2 (früher oft als Erweiterung von Hubs genutzt). |
+| **Brute-Force-Attacke** | IT-Sicherheit | Angriffsmethode, bei der Passwörter oder Schlüssel durch systematisches Ausprobieren aller möglichen Kombinationen ermittelt werden. |
+| **BSD** | Betriebssysteme | Berkeley Software Distribution – eine der beiden Hauptlinien von Unix (entwickelt an der UC Berkeley). |
+| **Bus Mastering** | Hardware | Technik, bei der Bus-Teilnehmer direkt Daten mit dem Arbeitsspeicher austauschen können, ohne die CPU dauerhaft zu belasten. |
+| **C** | Programmierung | Imperative Programmiersprache (1971/1972), entwickelt für die portierbare Umsetzung von Unix. |
+| **C++** | Programmierung | Objektorientierte Erweiterung der Programmiersprache C. |
+| **C#** | Programmierung | Von Microsoft entwickelte Programmiersprache für das .NET-Umfeld (ähnlich wie Java). |
+| **C-Standardbibliothek** | Programmierung | Plattformübergreifende Standardbibliothek von Funktionen für in C geschriebene Programme. |
+| **Callback-Methode** | Programmierung | Methode/Funktion, die einem anderen Programm oder Modul übergeben wird, um bei einem bestimmten Ereignis zurückgerufen zu werden. |
+| **CAPTCHA** | IT-Sicherheit / Web | Test zur Unterscheidung von Menschen und automatisierten Bots (z. B. verzerrte Zeichen oder Bildauswahl). |
+| **CGI** | Webentwicklung | Common Gateway Interface – älterer Standard zur dynamischen Generierung von Webinhalten durch externe Programme. |
+| **Child-Prozess** | Betriebssysteme | Prozess, der von einem anderen Prozess (Parent-Prozess) erzeugt wurde. |
+| **CIDR-Adressierung** | Netzwerk | Classless Inter-Domain Routing – flexible IP-Adressierung mit variabler Netz-/Host-Trennung über Präfixlänge (z. B. /24). |
+| **Cloud Computing** | Netzwerk / Infrastruktur | Bedarfsabhängige Bereitstellung von IT-Ressourcen (Rechenleistung, Speicher, Dienste) über ein Netzwerk/Internet meist per API oder Webportal. |
+| **Clustering** | Datenanalyse / ML | Verfahren des unüberwachten Lernens, das ähnliche Datensätze zu Gruppen (Clustern) zusammenfasst. |
+| **Cocoa** | Programmierung / macOS | API für die Entwicklung grafischer Anwendungen unter macOS. |
+| **Cookies** | Web / IT-Sicherheit | Kleine Datenpakete, die der Browser im Auftrag eines Webservers speichert und bei weiteren Anfragen mitsendet (z. B. für Session-Infos). |
+| **Container** | Betriebssysteme / Virtualisierung | Isolierte Laufzeitumgebung für Anwendungen, die sich den Kernel des Host-Betriebssystems teilt (bekanntestes Beispiel: Docker). |
+| **CSMA/CA** | Netzwerk | Carrier Sense Multiple Access / Collision Avoidance – Zugangsverfahren (u. a. bei WLAN), das Kollisionen vor dem Senden aktiv zu vermeiden sucht. |
+| **CSMA/CD** | Netzwerk | Carrier Sense Multiple Access / Collision Detection – Zugangsverfahren (klassisch bei Ethernet), das Kollisionen erkennt und darauf reagiert. |
+| **CSS** | Webentwicklung | Cascading Style Sheets – Stylesheet-Sprache zur Gestaltung und Layout-Definition von HTML-/Webdokumenten. |
+| **CUPS** | Betriebssysteme | Common Unix Printing System – Drucksystem für Unix- und Linux-Systeme. |
+| **Daemon** | Betriebssysteme | Hintergrundprozess unter Unix/Linux, der dauerhaft Dienste bereitstellt (entspricht grob einem Windows-Dienst). |
+| **DARPA** | Netzwerk / Geschichte | Siehe ARPA. |
+| **Datagramm** | Netzwerk | Datenpaket eines verbindungslosen Übertragungsprotokolls (z. B. IP oder UDP). |
+| **Datenstruktur** | Algorithmen & Datenstrukturen | Strukturierte Art der Organisation und Speicherung von Daten (z. B. Liste, Baum, Graph) für effiziente Algorithmen. |
+| **Deadlock** | Betriebssysteme / Programmierung | Verklemmung: Zwei oder mehr Prozesse blockieren sich gegenseitig, weil jeder auf Ressourcen wartet, die der andere hält. |
+| **Default-Gateway** | Netzwerk | Standard-Gateway: Router, an den Pakete gesendet werden, wenn kein spezifischerer Zielweg bekannt ist. |
+| **Deklaration** | Programmierung | Bekanntmachung einer Variable, Funktion oder Klasse mit Name und Typ gegenüber dem Compiler/Interpreter. |
+| **De-Morgan-Theorem** | Mathematik / Logik | Rechenregeln zur Umformung negierter UND-/ODER-Verknüpfungen: ¬(A ∧ B) ≡ ¬A ∨ ¬B und ¬(A ∨ B) ≡ ¬A ∧ ¬B. |
+| **Deep Learning** | Datenanalyse / ML | Teilbereich des Machine Learning mit mehrschichtigen künstlichen neuronalen Netzen. |
+| **Denial-of-Service-Angriff** | IT-Sicherheit | Angriff mit dem Ziel, einen Dienst oder ein System durch Überlastung oder gezielte Fehler unzugänglich zu machen. |
+| **Deployment** | Software-Engineering / Betrieb | Bereitstellung und Einrichtung einer Software oder eines Dienstes in einer Ziel- bzw. Produktivumgebung. |
+| **DHCP** | Netzwerk | Dynamic Host Configuration Protocol – weist Netzwerkgeräten automatisch IP-Konfigurationen (z. B. IP-Adresse, Subnetzmaske, Gateway) zu. |
+| **DHTML** | Webentwicklung | Dynamic HTML – Kombination aus HTML, CSS und JavaScript zur dynamischen Veränderung von Webseiten im Browser. |
+| **DIN** | Grundlagen / Standards | Deutsches Institut für Normung – erstellt Normen und Standards in Deutschland (z. B. DIN-Papierformate). |
+| **Disc-at-once** | Hardware / Medien | Brennverfahren, bei dem eine Audio-CD ohne Unterbrechung in einem Zug geschrieben wird. |
+| **DMA-Kanal** | Hardware | Direct Memory Access – direkter Datenzugriff zwischen Hardwarekomponenten und Arbeitsspeicher ohne ständige CPU-Beteiligung. |
+| **DNS** | Netzwerk | Domain Name System – hierarchisches Namenssystem, das Domainnamen in IP-Adressen auflöst. |
+| **DOM** | Webentwicklung / XML | Document Object Model – standardisierte Baumstruktur für HTML- und XML-Dokumente, die per Skript ausgelesen und verändert werden kann. |
+| **DoubleWord (DWord)** | Grundlagen / Hardware | Einheit bzw. Datenbreite von 32 Bit (4 Byte bzw. 2 Words). |
+| **DSL** | Netzwerk | Digital Subscriber Line – Technik zur schnellen Datenübertragung über bestehende Telefon-Kupferleitungen. |
+| **DTD** | XML / Datenformate | Document Type Definition – älteres Schema zur Festlegung der Struktur und erlaubten Elemente von SGML-/XML-Dokumenten. |
+| **Eclipse** | Softwareentwicklung | Verbreitete, durch Plugins erweiterbare integrierte Entwicklungsumgebung (IDE), ursprünglich für Java entwickelt. |
+| **Ecma** | Grundlagen / Standards | Standardisierungsorganisation (u. a. bekannt für ECMA-262 / ECMAScript als Basis von JavaScript). |
+| **EIDE** | Hardware | Enhanced Integrated Drive Electronics – älterer Standard für interne Laufwerke (heute weitgehend durch SATA abgelöst). |
+| **Eingabeaufforderung** | Betriebssysteme | Textbasierte Kommandozeile (Prompt), in der Befehle eingegeben und ausgeführt werden. |
+| **Endlicher Automat** | Theoretische Informatik | Einfaches Zustandsmodell mit endlicher Anzahl an Zuständen und Übergängen (weniger mächtig als eine Turingmaschine). |
+| **Enterprise-Anwendung** | Software-Engineering | Umfangreiche, oft verteilte Unternehmensanwendung zur Unterstützung von Geschäftsprozessen. |
+| **Entwicklungsumgebung** | Softwareentwicklung | Integrated Development Environment (IDE) – Softwarepaket mit Editor, Compiler/Debugger und Hilfswerkzeugen für Programmierer. |
+| **Escape-Sequenz** | Programmierung | Zeichenfolge mit Escape-Zeichen (in C/Java/Python meist `\`), um Sonder- oder Steuerzeichen wie Zeilenumbrüche (`\n`) darzustellen. |
+| **Ethernet** | Netzwerk | Wichtigster Standard für lokale Netzwerke (LAN), meist mit CSMA/CD bzw. Switched Ethernet und Twisted-Pair- oder Glasfaserkabeln. |
+| **ext4** | Betriebssysteme | Häufig genutztes Standard-Dateisystem unter Linux (Nachfolger von ext3). |
+| **Ereignisgesteuerte Prozessketten (EPK)** | Geschäftsprozessanalyse | Diagrammnotation zur Darstellung und Modellierung von Geschäftsprozessen anhand von Ereignissen und Funktionen. |
+| **Extreme Programming (XP)** | Software-Engineering | Agiles Vorgehensmodell mit Fokus auf Programmierpraktiken wie Pair Programming, Tests und kurzen Release-Zyklen. |
