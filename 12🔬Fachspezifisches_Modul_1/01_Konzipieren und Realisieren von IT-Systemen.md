@@ -7,7 +7,7 @@
 ### 🗺️ Navigation & Zusammenfassung
 * **Vorheriges Thema:** [[08_01_IT-Vertragsarten & Leistungsdokumentation]] <!-- ⚠️ Nicht vorhanden – Bitte erstellen -->
 * **Nächstes Thema:** [[02_Change Management & IT-Kommunikation]]
-* **Verwandte Bausteine:** [[02_Kaufmännische Kalkulationen]], [[🔍Glossar]]
+* **Verwandte Bausteine:** [[02_Kaufmännische Kalkulationen]], [[🔍Glossar (Fachbegriffe)]]
 
 ---
 
